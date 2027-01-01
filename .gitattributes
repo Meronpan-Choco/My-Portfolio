@@ -49,12 +49,12 @@ build/**          linguist-generated=true export-ignore
 # ==========================================
 # 5. バイナリ・アーカイブ除外
 # ==========================================
-*.png  binary export-ignore
-*.jpg  binary export-ignore
-*.jpeg binary export-ignore
-*.gif  binary export-ignore
-*.webp binary export-ignore
-*.ico  binary export-ignore
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.webp binary
+*.ico  binary
 *.pdf  binary export-ignore
 
 # git archive（ZIPダウンロード等）に含めないファイル
